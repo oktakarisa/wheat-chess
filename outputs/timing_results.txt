@@ -1,0 +1,4 @@
+
+Method 1 (loops): 12.4 μs ± 520 ns per loop
+Method 2 (append): 12.9 μs ± 1.08 μs per loop
+Method 3 (broadcast): 9.03 μs ± 327 ns per loop
