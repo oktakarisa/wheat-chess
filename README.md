@@ -90,7 +90,7 @@ Method 2 (append): 12.9 μs ± 1.08 μs per loop
 Method 3 (broadcast): 9.03 μs ± 327 ns per loop
 ```
 
-**Optional table format (for cleaner GitHub rendering):**
+**Table Format:**
 
 | Method       | Time (mean ± std)          |
 |-------------|---------------------------|
